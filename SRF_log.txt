@@ -1,0 +1,1190 @@
+12-14 15:28:01 enter v1.1.0 root=/storage/emulated/0/Android/data/com.GSQ.XiaWorld.googleplay/files/Mods/ShatterReforge
+12-14 15:28:01 DIAGNOSTIC v3.3: file logger connected; FX diagnostics will be written here
+12-14 15:28:01 DIAGNOSTIC v3.9: log file write test, version 3.9
+12-14 15:28:01 Fx.Init additive=Legacy Shaders/Particles/Additive alpha=Sprites/Default ready=true camera=true effectLayer=59623437 intensity=1.0
+12-14 15:28:01 core started
+12-14 15:28:03 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:28:07 gallery: bone_break on Gui Shan
+12-14 15:28:07 ERROR in Fx.Play bone_break: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:101: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:28:08 gallery: regrow on Gui Shan
+12-14 15:28:08 ERROR in Fx.Play regrow: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:114: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:28:08 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:28:09 gallery: tier_up on Gui Shan
+12-14 15:28:09 ERROR in Fx.Play tier_up: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:130: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:28:09 gallery: thunder_strike on Gui Shan
+12-14 15:28:09 Fx.Texture OK name=glow size=128x128
+12-14 15:28:09 ERROR in Fx.Play thunder_strike: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:173: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:28:10 Fx.Texture OK name=flame size=512x512
+12-14 15:28:10 Fx.Texture OK name=ring size=256x256
+12-14 15:28:10 gallery: circulate on Gui Shan
+12-14 15:28:10 ERROR in Fx.Play circulate: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:251: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:28:11 ERROR in Start.Check: [string "ShatterReforge"]:162: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:162: in function <[string "ShatterReforge"]:157>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:183: in function <[string "ShatterReforge"]:183>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:199: in function <[string "ShatterReforge"]:184>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:78: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:103: in function <Scripts/main.lua:100>
+12-14 15:28:13 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:28:18 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:28:23 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:28:26 FX test: ready=true add=Legacy Shaders/Particles/Additive alpha=Sprites/Default
+12-14 15:28:26 camera=true layer=Effect(59623437)
+12-14 15:28:26 textures glow=true flame=true ring=true
+12-14 15:28:26 settings fx=true auras=true tracked=0 withPath=0
+12-14 15:28:28 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:28:33 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:28:41 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:28:53 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:29:05 gallery: flesh_tear on Li Bin
+12-14 15:29:05 ERROR in Fx.Play flesh_tear: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:580: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:05 gallery: flesh_knit on Li Bin
+12-14 15:29:05 ERROR in Fx.Play flesh_knit: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:611: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:06 gallery: organ_rupture on Li Bin
+12-14 15:29:06 ERROR in Fx.Play organ_rupture: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:595: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:07 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:29:07 gallery: organ_kindle on Li Bin
+12-14 15:29:07 ERROR in Fx.Play organ_kindle: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:630: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:08 gallery: burden on Li Bin
+12-14 15:29:08 ERROR in Fx.Play burden: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:388: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:08 gallery: cast_off on Li Bin
+12-14 15:29:08 ERROR in Fx.Play cast_off: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:399: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:08 gallery: pyre_burn on Li Bin
+12-14 15:29:08 ERROR in Fx.Play pyre_burn: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:413: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:08 gallery: rebirth on Li Bin
+12-14 15:29:08 ERROR in Fx.Play rebirth: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:432: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:08 gallery: breath_glow on Li Bin
+12-14 15:29:09 gallery: fury_flare on Li Bin
+12-14 15:29:09 gallery: aura_Thunder on Li Bin
+12-14 15:29:09 ERROR in Fx.Play aura_Thunder: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:458: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:09 gallery: aura_Asura on Li Bin
+12-14 15:29:09 gallery: aura_Bone on Li Bin
+12-14 15:29:09 ERROR in Fx.Play aura_Bone: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:525: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:10 gallery: aura_Poison on Li Bin
+12-14 15:29:10 ERROR in Fx.Play aura_Poison: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:534: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:10 gallery: aura_Furnace on Li Bin
+12-14 15:29:10 ERROR in Fx.Play aura_Furnace: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:549: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:11 gallery: aura_Mountain on Li Bin
+12-14 15:29:11 ERROR in Fx.Play aura_Mountain: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:559: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:12 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:29:12 gallery: aura_Nirvana on Li Bin
+12-14 15:29:12 Fx.Texture OK name=mote size=48x48
+12-14 15:29:12 ERROR in Fx.Play aura_Nirvana: cannot set playOnAwake, no such field
+stack traceback:
+	[C]: in ?
+	[C]: in ?
+	[C]: in metamethod 'newindex'
+	[string "ShatterReforge"]:333: in field 'Burst'
+	[string "ShatterReforge"]:566: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:12 gallery: bone_break on Li Bin
+12-14 15:29:12 ERROR in Fx.Play bone_break: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:101: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:13 gallery: regrow on Li Bin
+12-14 15:29:13 ERROR in Fx.Play regrow: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:114: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:13 gallery: tier_up on Li Bin
+12-14 15:29:13 ERROR in Fx.Play tier_up: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:130: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:13 gallery: thunder_strike on Li Bin
+12-14 15:29:13 ERROR in Fx.Play thunder_strike: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:173: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:13 gallery: circulate on Li Bin
+12-14 15:29:13 ERROR in Fx.Play circulate: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:251: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:13 gallery: flesh_tear on Li Bin
+12-14 15:29:13 ERROR in Fx.Play flesh_tear: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:580: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:13 gallery: flesh_knit on Li Bin
+12-14 15:29:13 ERROR in Fx.Play flesh_knit: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:611: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:14 gallery: organ_rupture on Li Bin
+12-14 15:29:14 ERROR in Fx.Play organ_rupture: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:595: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:14 gallery: organ_kindle on Li Bin
+12-14 15:29:14 ERROR in Fx.Play organ_kindle: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:630: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:14 gallery: burden on Li Bin
+12-14 15:29:14 ERROR in Fx.Play burden: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:388: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:14 gallery: cast_off on Li Bin
+12-14 15:29:14 ERROR in Fx.Play cast_off: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:399: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:14 gallery: pyre_burn on Li Bin
+12-14 15:29:14 ERROR in Fx.Play pyre_burn: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:413: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:15 gallery: rebirth on Li Bin
+12-14 15:29:15 ERROR in Fx.Play rebirth: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:432: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:15 gallery: breath_glow on Li Bin
+12-14 15:29:15 gallery: fury_flare on Li Bin
+12-14 15:29:15 gallery: aura_Thunder on Li Bin
+12-14 15:29:15 ERROR in Fx.Play aura_Thunder: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:458: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:15 gallery: aura_Asura on Li Bin
+12-14 15:29:16 gallery: aura_Bone on Li Bin
+12-14 15:29:16 ERROR in Fx.Play aura_Bone: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:525: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:16 gallery: aura_Poison on Li Bin
+12-14 15:29:16 ERROR in Fx.Play aura_Poison: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:534: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:17 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:29:22 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:29:27 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:29:31 gallery: aura_Furnace on Li Bin
+12-14 15:29:31 ERROR in Fx.Play aura_Furnace: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:549: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:32 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:29:33 gallery: aura_Mountain on Li Bin
+12-14 15:29:33 ERROR in Fx.Play aura_Mountain: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:559: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:33 gallery: aura_Nirvana on Li Bin
+12-14 15:29:33 ERROR in Fx.Play aura_Nirvana: cannot set playOnAwake, no such field
+stack traceback:
+	[C]: in ?
+	[C]: in ?
+	[C]: in metamethod 'newindex'
+	[string "ShatterReforge"]:333: in field 'Burst'
+	[string "ShatterReforge"]:566: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:37 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:29:42 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:29:47 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:29:52 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:29:55 gallery: bone_break on Gui Shan
+12-14 15:29:55 ERROR in Fx.Play bone_break: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:101: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:56 gallery: regrow on Gui Shan
+12-14 15:29:56 ERROR in Fx.Play regrow: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:114: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:56 gallery: tier_up on Gui Shan
+12-14 15:29:56 ERROR in Fx.Play tier_up: [string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+stack traceback:
+	[C]: in function 'error'
+	[string "ShatterReforge"]:108: in field 'Quad'
+	[string "ShatterReforge"]:130: in upvalue 'fn'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:650>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:650: in function <[string "ShatterReforge"]:647>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:95: in field 'Play'
+	[string "ShatterReforge"]:677: in field 'Next'
+	[string "ShatterReforge"]:97: in function <[string "ShatterReforge"]:96>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:96: in function <[string "ShatterReforge"]:95>
+12-14 15:29:57 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:30:02 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:30:07 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:30:11 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:30:15 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:30:20 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:30:25 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:30:25 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:30:30 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:30:35 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:30:40 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:30:53 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:30:58 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:31:03 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:31:08 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>
+12-14 15:31:13 ERROR in World.Tick: [string "ShatterReforge"]:243: attempt to compare number with XiaWorld.JInt
+stack traceback:
+	[string "ShatterReforge"]:243: in function <[string "ShatterReforge"]:222>
+	[C]: in function 'xpcall'
+	[string "ShatterReforge"]:69: in field 'Try'
+	[string "ShatterReforge"]:200: in function <[string "ShatterReforge"]:193>
+	[C]: in function 'pcall'
+	[string "ShatterReforge"]:85: in method 'OnStep'
+	[string "?"]:84: in upvalue 'fnCallback'
+	[string "?"]:376: in function <[string "?"]:376>
+	[C]: in function 'xpcall'
+	[string "?"]:376: in method 'Call'
+	Scripts/main.lua:93: in function <Scripts/main.lua:89>

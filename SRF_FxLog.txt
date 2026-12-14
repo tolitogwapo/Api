@@ -1,0 +1,98 @@
+15:03:00 ---- script loaded (SRF_FxLog) ----
+15:09:09 ---- script loaded (SRF_FxLog) ----
+15:27:53 ---- script loaded (SRF_FxLog) ----
+15:27:59 hooked Fx.Play and Fx.Quad
+15:28:01 ---- OnEnter (game loaded) ----
+15:28:01 version=1.1.0 platform=Android: 11 gpu=OpenGLES3: 11
+15:28:01 shader Particles/Additive -> false
+15:28:01 shader Legacy Shaders/Particles/Additive -> true
+15:28:01 shader Mobile/Particles/Additive -> true
+15:28:01 shader Sprites/Default -> true
+15:28:01 shader Particles/Alpha Blended -> false
+15:28:01 shader Unlit/Transparent -> true
+15:28:01 shader Unlit/Color -> true
+15:28:01 shader UI/Default -> true
+15:28:01 camera main=true ortho=true size=11.0 pos=(57.00, 74.00, -300.00): -1194229760 cull=33542089
+15:28:01 sortingLayer Default id=0 valid=true
+15:28:01 sortingLayer Effect id=59623437 valid=true
+15:28:01 sortingLayer Weather id=-1014409825 valid=true
+15:28:01 sortingLayer Npc id=346602869 valid=true
+15:28:01 sortingLayer UI id=392639633 valid=true
+15:28:01 texture glow path=/storage/emulated/0/Android/data/com.GSQ.XiaWorld.googleplay/files/Mods/ShatterReforge/Resources/Spr/FX/glow.png bytes=5960
+15:28:01 texture flame path=/storage/emulated/0/Android/data/com.GSQ.XiaWorld.googleplay/files/Mods/ShatterReforge/Resources/Spr/FX/flame.png bytes=46990
+15:28:01 texture ring path=/storage/emulated/0/Android/data/com.GSQ.XiaWorld.googleplay/files/Mods/ShatterReforge/Resources/Spr/FX/ring.png bytes=15647
+15:28:01 texture arms path=/storage/emulated/0/Android/data/com.GSQ.XiaWorld.googleplay/files/Mods/ShatterReforge/Resources/Spr/FX/arms.png bytes=10380
+15:28:01 SRF.Fx=true ready=false add=nil alpha=nil
+15:28:01 settings fx=true auras=true
+15:28:07 Fx.Quad FAILED tex=glow error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:28:07 Fx.Play bone_break npc=Gui Shan ok=true res=false
+15:28:08 Fx.Quad FAILED tex=glow error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:28:08 Fx.Play regrow npc=Gui Shan ok=true res=false
+15:28:09 Fx.Quad FAILED tex=glow error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:28:09 Fx.Play tier_up npc=Gui Shan ok=true res=false
+15:28:09 Fx.Quad FAILED tex=glow error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:28:09 Fx.Play thunder_strike npc=Gui Shan ok=true res=false
+15:28:10 Fx.Quad FAILED tex=ring error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:28:10 Fx.Play circulate npc=Gui Shan ok=true res=false
+15:28:10 tracked=0 live=0 plays=5 quads=5 failed=5
+15:28:18 tracked=0 live=0 plays=5 quads=5 failed=5
+15:28:26 tracked=0 live=0 plays=5 quads=5 failed=5
+15:28:34 tracked=0 live=0 plays=5 quads=5 failed=5
+15:28:43 tracked=0 live=0 plays=5 quads=5 failed=5
+15:28:51 tracked=0 live=0 plays=5 quads=5 failed=5
+15:28:59 tracked=0 live=0 plays=5 quads=5 failed=5
+15:29:05 Fx.Quad FAILED tex=glow error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:05 Fx.Play flesh_tear npc=Li Bin ok=true res=false
+15:29:05 Fx.Quad FAILED tex=glow error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:05 Fx.Play flesh_knit npc=Li Bin ok=true res=false
+15:29:06 Fx.Quad FAILED tex=glow error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:06 Fx.Play organ_rupture npc=Li Bin ok=true res=false
+15:29:07 tracked=0 live=0 plays=8 quads=8 failed=8
+15:29:07 Fx.Quad FAILED tex=glow error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:07 Fx.Play organ_kindle npc=Li Bin ok=true res=false
+15:29:08 Fx.Quad FAILED tex=peak error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:08 Fx.Play burden npc=Li Bin ok=true res=false
+15:29:08 Fx.Quad FAILED tex=peak error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:08 Fx.Play cast_off npc=Li Bin ok=true res=false
+15:29:08 Fx.Quad FAILED tex=flame error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:08 Fx.Play pyre_burn npc=Li Bin ok=true res=false
+15:29:08 Fx.Quad FAILED tex=pillar error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:08 Fx.Play rebirth npc=Li Bin ok=true res=false
+15:29:08 Fx.Quad FAILED tex=glow error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:08 Fx.Quad FAILED tex=mote error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:08 Fx.Play breath_glow npc=Li Bin ok=true res=true
+15:29:09 Fx.Quad FAILED tex=glow error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:09 Fx.Quad FAILED tex=ring error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:09 Fx.Quad FAILED tex=flame error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:09 Fx.Play fury_flare npc=Li Bin ok=true res=true
+15:29:09 Fx.Quad FAILED tex=glow error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:09 Fx.Play aura_Thunder npc=Li Bin ok=true res=false
+15:29:09 Fx.Quad FAILED tex=flame error=[string "ShatterReforge"]:180: attempt to call a nil value (field 'CreatePrimitive')
+15:29:09 Fx.Play aura_Asura npc=Li Bin ok=true res=true
+15:29:09 Fx.Play aura_Bone npc=Li Bin ok=true res=false
+15:29:10 Fx.Play aura_Poison npc=Li Bin ok=true res=false
+15:29:10 Fx.Play aura_Furnace npc=Li Bin ok=true res=false
+15:29:11 Fx.Play aura_Mountain npc=Li Bin ok=true res=false
+15:29:12 Fx.Play aura_Nirvana npc=Li Bin ok=true res=false
+15:29:12 Fx.Play bone_break npc=Li Bin ok=true res=false
+15:29:13 Fx.Play regrow npc=Li Bin ok=true res=false
+15:29:13 Fx.Play tier_up npc=Li Bin ok=true res=false
+15:29:13 Fx.Play thunder_strike npc=Li Bin ok=true res=false
+15:29:13 Fx.Play circulate npc=Li Bin ok=true res=false
+15:29:13 Fx.Play flesh_tear npc=Li Bin ok=true res=false
+15:29:13 Fx.Play flesh_knit npc=Li Bin ok=true res=false
+15:29:14 Fx.Play organ_rupture npc=Li Bin ok=true res=false
+15:29:14 Fx.Play organ_kindle npc=Li Bin ok=true res=false
+15:29:14 Fx.Play burden npc=Li Bin ok=true res=false
+15:29:14 Fx.Play cast_off npc=Li Bin ok=true res=false
+15:29:14 Fx.Play pyre_burn npc=Li Bin ok=true res=false
+15:29:15 Fx.Play rebirth npc=Li Bin ok=true res=false
+15:29:15 tracked=0 live=0 plays=35 quads=39 failed=39
+15:29:15 Fx.Play breath_glow npc=Li Bin ok=true res=true
+15:29:15 Fx.Play fury_flare npc=Li Bin ok=true res=true
+15:29:15 Fx.Play aura_Thunder npc=Li Bin ok=true res=false
+15:29:15 Fx.Play aura_Asura npc=Li Bin ok=true res=true
+15:29:16 Fx.Play aura_Bone npc=Li Bin ok=true res=false
+15:29:23 tracked=0 live=0 plays=41 quads=50 failed=50
+15:29:31 tracked=0 live=0 plays=41 quads=50 failed=50
+15:29:39 tracked=0 live=0 plays=44 quads=52 failed=52
